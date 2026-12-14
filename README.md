@@ -33,4 +33,3 @@ The script prompts for Goodreads credentials and requires a ChromeDriver compati
 - `goodreads_books_with_many_ratings.py` - Selenium data collection script.
 - `goodreads_books_with_many_ratings_ggplot.R` - ggplot2 visualization script.
 - `goodreads_plot_with_images.png` - generated ratings visualization.
-- `www/` - downloaded book cover images.
