@@ -3,4 +3,5 @@
 .RData
 .Ruserdata
 *.png
+!goodreads_plot_with_images.png
 rsconnect
